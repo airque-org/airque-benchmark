@@ -102,7 +102,7 @@ The data is derived from adsb.lol data, © adsb.lol contributors, ODbL 1.0. Airp
 
 ## How to cite
 
-> Jiahong Que ({{DECISION: release year}}). AirQue Airport Data Quality Benchmark v0.1.0 (2026-11-11 to 2026-12-10, 600 rows). Derived from adsb.lol data, © adsb.lol contributors, ODbL 1.0. Airport reference: OurAirports, public domain. https://github.com/airque-org/airque-benchmark
+> Jiahong Que (2026). AirQue Airport Data Quality Benchmark v0.1.0 (2026-11-11 to 2026-12-10, 600 rows). Derived from adsb.lol data, © adsb.lol contributors, ODbL 1.0. Airport reference: OurAirports, public domain. https://github.com/airque-org/airque-benchmark
 
 There is no DOI yet. [CITATION.cff](CITATION.cff) holds the same details for reference managers.
 

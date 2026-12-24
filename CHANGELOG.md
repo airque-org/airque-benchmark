@@ -4,7 +4,7 @@ Every change to the data, the thresholds or a definition gets a new version. Pub
 
 ## v0.1.0
 
-First public version. Release date: {{DECISION: release date}}
+First public version. Release date: 2026-12-24
 
 - 20 European airports, 2026-11-11 to 2026-12-10, 600 rows.
 - Grades for three uses: Airborne traffic, Approach & holding, Ground surface.

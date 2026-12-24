@@ -3,6 +3,7 @@ message: "If you use this data set, please cite it as below and keep the attribu
 type: dataset
 title: "AirQue Airport Data Quality Benchmark"
 version: v0.1.0
+date-released: 2026-12-24
 authors:
   - family-names: Que
     given-names: Jiahong
