@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this data set, please cite it as below and keep the attribution to adsb.lol contributors."
+type: dataset
+title: "AirQue Airport Data Quality Benchmark"
+version: v0.1.0
+authors:
+  - family-names: Que
+    given-names: Jiahong
+abstract: >-
+  Daily data quality grades for open ADS-B data at 20 European airports, 2026-11-11 to
+  2026-12-10 (600 rows), separately for airborne traffic, approach and holding, and ground
+  surface. Derived from adsb.lol data, © adsb.lol contributors, ODbL 1.0. Airport reference:
+  OurAirports, public domain.
+keywords:
+  - ADS-B
+  - data quality
+  - airports
+  - aviation
+  - open data
+# The data set. Code in this repository is under MIT, text and figures under CC-BY-4.0.
+license: ODbL-1.0
+repository-code: "https://github.com/airque-org/airque-benchmark"
+url: "https://airque.org"

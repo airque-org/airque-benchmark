@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+# Data files are checked by SHA-256, so git must never change their bytes.
+data/v0.1.0/*.csv -text
+data/v0.1.0/*.parquet binary
+data/v0.1.0/SHA256SUMS -text
+data/v0.1.0/release_manifest.json -text

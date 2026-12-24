@@ -1,0 +1,40 @@
+name: Method question
+description: Something about the measures, thresholds or grades is unclear or could be better.
+title: "[Method] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [methodology](https://github.com/airque-org/airque-benchmark/blob/main/docs/METHODOLOGY.md) and the [data dictionary](https://github.com/airque-org/airque-benchmark/blob/main/docs/DATA_DICTIONARY.md) may already have the answer.
+
+        **Do not post anything that identifies a single aircraft:** no transponder address, registration, callsign, flight number or track.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - A measure or field
+        - A threshold or a grade
+        - Known limits
+        - How to use the data for my analysis
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What do you want to use the data for?
+      description: Optional. It helps us to give a useful answer.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send it
+      options:
+        - label: This issue contains nothing that identifies a single aircraft.
+          required: true

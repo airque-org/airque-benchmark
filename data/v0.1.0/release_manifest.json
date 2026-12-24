@@ -1,0 +1,53 @@
+{
+  "dataset": "AirQue Airport Data Quality Benchmark",
+  "version": "v0.1.0",
+  "first_day": "2026-11-11",
+  "last_day": "2026-12-10",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Derived from adsb.lol data, © adsb.lol contributors, ODbL 1.0. Airport reference: OurAirports, public domain.",
+  "files": [
+    {
+      "file": "airport_daily_quality.csv",
+      "rows": 600,
+      "columns": 33,
+      "bytes": 224235,
+      "sha256": "9562f4b0ef615ece91afab143a42f5eca83509a0f42463f9eac84c43c24c9bb3"
+    },
+    {
+      "file": "airport_daily_quality.parquet",
+      "rows": 600,
+      "columns": 33,
+      "bytes": 67496,
+      "sha256": "ebbfe80a9d60de0a62d418c9794c5f35eedfde3c7320546f1b8677fd6589841e"
+    },
+    {
+      "file": "airports.csv",
+      "rows": 20,
+      "columns": 11,
+      "bytes": 2627,
+      "sha256": "5c7f9d410d82fb39d099f3d88c9bff51e5ebdadd10095e4d1f294cc1547cce74"
+    },
+    {
+      "file": "airports.parquet",
+      "rows": 20,
+      "columns": 11,
+      "bytes": 4645,
+      "sha256": "880bb1a02b2370d94810948d736fc2913ea0bf7790ffd0013d980c4568434abd"
+    },
+    {
+      "file": "quality_thresholds.csv",
+      "rows": 13,
+      "columns": 8,
+      "bytes": 2514,
+      "sha256": "1c3709119f653e6e67032ae016eaf057dc5168769bd90467dc2ce59ad6cd594d"
+    },
+    {
+      "file": "quality_thresholds.parquet",
+      "rows": 13,
+      "columns": 8,
+      "bytes": 4310,
+      "sha256": "7f4ee35b41b20a79932a18dc812fcf56b11ff7830db8204c7ff64a8400043e66"
+    }
+  ]
+}

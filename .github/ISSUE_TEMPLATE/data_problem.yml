@@ -1,0 +1,49 @@
+name: Data problem
+description: A value, grade, file or checksum looks wrong.
+title: "[Data] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting this. Please check the [known limits](https://github.com/airque-org/airque-benchmark/blob/main/docs/LIMITATIONS.md) first.
+
+        **Do not post anything that identifies a single aircraft:** no transponder address, registration, callsign, flight number or track. Airport and day are enough.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: table
+    attributes:
+      label: Table or file
+      options:
+        - airport_daily_quality
+        - airports
+        - quality_thresholds
+        - Checksums or download
+        - Documentation or example
+    validations:
+      required: true
+  - type: input
+    id: rows
+    attributes:
+      label: Airport, day and field
+      description: Leave empty if the problem is not about single rows.
+      placeholder: EDDF, 2026-11-13, ground_point_ratio_30km
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what did you expect?
+      description: If you compared it with another source, please say which one.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send it
+      options:
+        - label: This issue contains nothing that identifies a single aircraft.
+          required: true
